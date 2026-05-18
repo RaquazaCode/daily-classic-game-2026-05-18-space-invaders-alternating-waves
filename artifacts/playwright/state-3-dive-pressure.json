@@ -1,0 +1,93 @@
+{
+  "mode": "running",
+  "score": 26,
+  "bestScore": 26,
+  "lives": 4,
+  "waveNumber": 3,
+  "waveStyle": "dive",
+  "waveStyleLabel": "Dive Pressure",
+  "waveClears": 2,
+  "invadersRemaining": 32,
+  "shieldsRemaining": 92,
+  "combo": 2,
+  "maxCombo": 2,
+  "lastWaveBonus": 0,
+  "accuracy": 0.29,
+  "nextWaveMs": 0,
+  "player": {
+    "x": 410,
+    "y": 634,
+    "respawnMs": 0
+  },
+  "hotInvaders": [
+    {
+      "x": 505.62,
+      "y": 318.16,
+      "row": 3,
+      "status": "diving",
+      "points": 20
+    },
+    {
+      "x": 723.83,
+      "y": 347.13,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 647.38,
+      "y": 346.49,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 497.66,
+      "y": 345.13,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 424.66,
+      "y": 344.56,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 807.29,
+      "y": 295.63,
+      "row": 3,
+      "status": "formation",
+      "points": 20
+    }
+  ],
+  "enemyProjectiles": [
+    {
+      "x": 444.93,
+      "y": 562.92
+    },
+    {
+      "x": 511.94,
+      "y": 342.06
+    }
+  ],
+  "playerProjectiles": [
+    {
+      "x": 305,
+      "y": 21
+    }
+  ],
+  "statusLine": "Dive Pressure active. 32 invaders remain.",
+  "coordinateSystem": "origin top-left, x right, y down",
+  "recentEvents": [
+    "Enter starts the defense.",
+    "Arrow keys or A/D move the cannon.",
+    "Space fires. P pauses. R resets.",
+    "Wave 3/4: Dive Pressure.",
+    "Showcase start armed at wave 3.",
+    "Invader down +10.",
+    "Invader down +16."
+  ]
+}

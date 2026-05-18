@@ -1,0 +1,80 @@
+{
+  "mode": "running",
+  "score": 2912,
+  "bestScore": 2912,
+  "lives": 1,
+  "waveNumber": 2,
+  "waveStyle": "sweep",
+  "waveStyleLabel": "Sweep Arc",
+  "waveClears": 1,
+  "invadersRemaining": 34,
+  "shieldsRemaining": 70,
+  "combo": 2,
+  "maxCombo": 19,
+  "lastWaveBonus": 0,
+  "accuracy": 0.11,
+  "nextWaveMs": 0,
+  "player": {
+    "x": 270,
+    "y": 634,
+    "respawnMs": 0
+  },
+  "hotInvaders": [
+    {
+      "x": 258.17,
+      "y": 338.1,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 326.56,
+      "y": 336.41,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 393.67,
+      "y": 334.68,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 460.58,
+      "y": 333.11,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 528.41,
+      "y": 331.88,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 598.13,
+      "y": 331.16,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    }
+  ],
+  "enemyProjectiles": [],
+  "playerProjectiles": [],
+  "statusLine": "Sweep Arc active. 34 invaders remain.",
+  "coordinateSystem": "origin top-left, x right, y down",
+  "recentEvents": [
+    "Invader down +68.",
+    "Invader down +64.",
+    "Enemy fire broke through. 1 ships remain.",
+    "Invader down +50.",
+    "Invader down +56.",
+    "Formation Lock cleared +1010.",
+    "Sweep Arc is approaching from deep orbit.",
+    "Wave 2/4: Sweep Arc."
+  ]
+}
