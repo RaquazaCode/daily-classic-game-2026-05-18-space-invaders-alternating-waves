@@ -1,0 +1,83 @@
+{
+  "mode": "running",
+  "score": 20,
+  "bestScore": 20,
+  "lives": 4,
+  "waveNumber": 2,
+  "waveStyle": "sweep",
+  "waveStyleLabel": "Sweep Arc",
+  "waveClears": 1,
+  "invadersRemaining": 33,
+  "shieldsRemaining": 91,
+  "combo": 1,
+  "maxCombo": 1,
+  "lastWaveBonus": 0,
+  "accuracy": 0.17,
+  "nextWaveMs": 0,
+  "player": {
+    "x": 235,
+    "y": 634,
+    "respawnMs": 0
+  },
+  "hotInvaders": [
+    {
+      "x": 251.33,
+      "y": 360.83,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 591.8,
+      "y": 360.76,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 321.62,
+      "y": 359.7,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 523.8,
+      "y": 359.65,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 389.82,
+      "y": 359.08,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 456.85,
+      "y": 359.07,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    }
+  ],
+  "enemyProjectiles": [
+    {
+      "x": 629.63,
+      "y": 389.97
+    }
+  ],
+  "playerProjectiles": [],
+  "statusLine": "Sweep Arc active. 33 invaders remain.",
+  "coordinateSystem": "origin top-left, x right, y down",
+  "recentEvents": [
+    "Enter starts the defense.",
+    "Arrow keys or A/D move the cannon.",
+    "Space fires. P pauses. R resets.",
+    "Wave 2/4: Sweep Arc.",
+    "Showcase start armed at wave 2.",
+    "Invader down +20."
+  ]
+}

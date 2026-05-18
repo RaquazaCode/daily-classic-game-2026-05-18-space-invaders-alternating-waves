@@ -1,0 +1,32 @@
+{
+  "mode": "title",
+  "score": 0,
+  "bestScore": 26,
+  "lives": 4,
+  "waveNumber": 0,
+  "waveStyle": "formation",
+  "waveStyleLabel": "Formation Lock",
+  "waveClears": 0,
+  "invadersRemaining": 0,
+  "shieldsRemaining": 92,
+  "combo": 0,
+  "maxCombo": 0,
+  "lastWaveBonus": 0,
+  "accuracy": 1,
+  "nextWaveMs": 0,
+  "player": {
+    "x": 480,
+    "y": 634,
+    "respawnMs": 0
+  },
+  "hotInvaders": [],
+  "enemyProjectiles": [],
+  "playerProjectiles": [],
+  "statusLine": "Press Start or Enter to repel the first wave.",
+  "coordinateSystem": "origin top-left, x right, y down",
+  "recentEvents": [
+    "Enter starts the defense.",
+    "Arrow keys or A/D move the cannon.",
+    "Space fires. P pauses. R resets."
+  ]
+}

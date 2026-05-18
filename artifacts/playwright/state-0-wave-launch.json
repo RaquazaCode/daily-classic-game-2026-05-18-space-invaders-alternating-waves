@@ -1,0 +1,76 @@
+{
+  "mode": "running",
+  "score": 0,
+  "bestScore": 0,
+  "lives": 4,
+  "waveNumber": 1,
+  "waveStyle": "formation",
+  "waveStyleLabel": "Formation Lock",
+  "waveClears": 0,
+  "invadersRemaining": 28,
+  "shieldsRemaining": 92,
+  "combo": 0,
+  "maxCombo": 0,
+  "lastWaveBonus": 0,
+  "accuracy": 1,
+  "nextWaveMs": 0,
+  "player": {
+    "x": 480,
+    "y": 634,
+    "respawnMs": 0
+  },
+  "hotInvaders": [
+    {
+      "x": 452,
+      "y": 326,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 526,
+      "y": 326,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 378,
+      "y": 326,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 304,
+      "y": 326,
+      "row": 4,
+      "status": "formation",
+      "points": 10
+    },
+    {
+      "x": 452,
+      "y": 274,
+      "row": 3,
+      "status": "formation",
+      "points": 20
+    },
+    {
+      "x": 526,
+      "y": 274,
+      "row": 3,
+      "status": "formation",
+      "points": 20
+    }
+  ],
+  "enemyProjectiles": [],
+  "playerProjectiles": [],
+  "statusLine": "Formation Lock enters the lane. Protect the shields.",
+  "coordinateSystem": "origin top-left, x right, y down",
+  "recentEvents": [
+    "Enter starts the defense.",
+    "Arrow keys or A/D move the cannon.",
+    "Space fires. P pauses. R resets.",
+    "Wave 1/4: Formation Lock."
+  ]
+}
